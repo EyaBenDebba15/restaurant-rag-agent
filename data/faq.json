@@ -1,0 +1,14 @@
+[
+  {"topic": "Opening hours", "answer": "We are open from Tuesday to Sunday, 12:00 to 14:30 and 19:00 to 22:30. We are closed on Monday."},
+  {"topic": "Reservations", "answer": "Book a table by phone or on our website. We keep a late table for 15 minutes."},
+  {"topic": "Large groups", "answer": "Groups of more than 8 people must book two days ahead and choose a set menu."},
+  {"topic": "Delivery", "answer": "We deliver within 5 km for 3 euros. Delivery is free above 40 euros."},
+  {"topic": "Takeaway", "answer": "Every dish except the steak and the fondant can be packed to take home."},
+  {"topic": "Payment", "answer": "We accept cash, bank cards and meal vouchers. We do not accept cheques."},
+  {"topic": "Parking", "answer": "A public car park is two minutes away on foot. Ask us for a one-hour ticket."},
+  {"topic": "Children", "answer": "We have high chairs, and half portions of any pasta dish."},
+  {"topic": "Pets", "answer": "Dogs are welcome on the terrace only."},
+  {"topic": "Accessibility", "answer": "The entrance and the toilets are accessible by wheelchair."},
+  {"topic": "Internet", "answer": "Free wifi is available. The code is on your receipt."},
+  {"topic": "Celebrations", "answer": "Tell us about a birthday when you book and we will bring the dessert with a candle."}
+]
