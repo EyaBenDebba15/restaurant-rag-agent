@@ -1,0 +1,5 @@
+groq
+numpy
+pytest
+python-dotenv
+sentence-transformers
