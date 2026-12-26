@@ -64,7 +64,3 @@ They check that an excluded allergen never appears, that orders are valid, and t
 - The menu, the prices and the allergens are made up. Do not use them for real food advice.
 - The evaluation measures the search only, not the quality of the answers.
 - The conversation has not been tested with the live Groq API in this version.
-
-## Background
-
-The first version was an academic project at INSAT in 2025, made by a team of two: a waiter that called tools on a menu of 4 dishes. I rewrote it in December 2026 and added the retrieval, the filters, the evaluation and the tests.
